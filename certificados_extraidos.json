@@ -1,0 +1,58 @@
+{
+    "certificados": [
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "III CIRCUITO DE INOVAÇÃO",
+            "instituicao": "Informação incerta ou não encontrada",
+            "carga_minutos": 360,
+            "data_realizacao": "20 a 24 de outubro de 2025",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": false
+        },
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "II CIRCUITO EMPRESA JÚNIOR",
+            "instituicao": "Universidade Estadual do Tocantins",
+            "carga_minutos": 180,
+            "data_realizacao": "26 a 27 de março de 2024",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": false
+        },
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "I FESTIVAL DE CRIATIVIDADE E\nINOVAÇÃO",
+            "instituicao": "Universidade Estadual do Tocantins",
+            "carga_minutos": 120,
+            "data_realizacao": "29 a 30 de abril de 2025",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": false
+        },
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "JORNADA ACADÊMICA DO CURSO DE\nSISTEMAS DE INFORMAÇÃO",
+            "instituicao": "Universidade Estadual do Tocantins",
+            "carga_minutos": 225,
+            "data_realizacao": "6 a 7 de novembro de 2023",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": false
+        },
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "PROTOTIPAGEM COM FIGMA",
+            "instituicao": "Universidade Estadual do Tocantins",
+            "carga_minutos": 180,
+            "data_realizacao": "Informação incerta ou não encontrada",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": false
+        },
+        {
+            "aluno": "JOSÉ RODRIGUES SIQUEIRA NETO",
+            "evento": "PROTOTIPAGEM COM FIGMA (Cópia)",
+            "instituicao": "Universidade Estadual do Tocantins",
+            "carga_minutos": 180,
+            "data_realizacao": "Informação incerta ou não encontrada",
+            "grupo_atividade": "III - Extensão e Eventos Diversos",
+            "is_copia": true
+        }
+    ]
+}

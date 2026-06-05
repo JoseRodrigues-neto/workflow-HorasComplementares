@@ -1,0 +1,39 @@
+type: object
+required:
+  - certificados
+properties:
+  certificados:
+    type: array
+    items:
+      type: object
+      required:
+        - aluno
+        - evento
+        - instituicao
+        - carga_minutos
+        - data_realizacao
+        - grupo_atividade
+        - is_copia
+      properties:
+        aluno:
+          type: string
+          minLength: 3
+        evento:
+          type: string
+          minLength: 3
+        instituicao:
+          type: string
+        carga_minutos:
+          type: integer
+          minimum: 0
+        data_realizacao:
+          type: string
+        grupo_atividade:
+          type: string
+          enum:
+            - "I - Ensino"
+            - "II - Pesquisa"
+            - "III - Extensão e Eventos Diversos"
+            - "A Definir"
+        is_copia:
+          type: boolean

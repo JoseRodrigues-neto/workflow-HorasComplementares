@@ -7,3 +7,7 @@ Foi desenvolvido para simplificar o processo de validação de atividades comple
 Objetivos
 Automatizar a leitura de certificados acadêmicos.
 Extrair informações relevantes dos documentos.
+
+Como usar
+- Crie uma pasta chamada /certificados e coloque seu certificados dentro 
+- No Antigravity rode o workflow: certificados_workflow
